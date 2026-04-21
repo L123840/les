@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>女同理想型深度心理测试 | Les TPH人格理想型测评</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 首页 -->
+    <div id="home" class="page active">
+        <div class="container">
+            <div class="glass">
+                <h1>LES理想型测试</h1>
+                <p class="subtitle">Les 43型理想型测评</p>
+                <p class="description">本测试从发型偏好、核心气质等维度，精准定位你对理想型的核心期待。请凭第一直觉回答。</p>
+                <button id="start-test" class="btn">开始测试</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 答题页面 -->
+    <div id="quiz" class="page">
+        <div class="container">
+            <div class="glass">
+                <div class="progress-container">
+                    <div id="progress" class="progress"></div>
+                    <span id="progress-text" class="progress-text">1/37</span>
+                </div>
+                <h2 id="question-number" class="question-number">第一部分：发型偏好</h2>
+                <h3 id="question-text" class="question-text">1. 如果闭上眼睛想象那个"她"，最先浮现的发型轮廓是？</h3>
+                <div id="options" class="options">
+                    <div class="option" data-value="A">
+                        <span class="option-label">A</span>
+                        <span class="option-text">长发——及肩以下，或直或卷，有女性化的流动感。 → 请回答第2-4题（长发分支）</span>
+                    </div>
+                    <div class="option" data-value="B">
+                        <span class="option-label">B</span>
+                        <span class="option-text">短发——耳朵以上或齐耳，利落清爽，有少年感。 → 请回答第5-7题（短发分支）</span>
+                    </div>
+                    <div class="option" data-value="C">
+                        <span class="option-label">C</span>
+                        <span class="option-text">鲻鱼头/狼尾——前短后长，有层次感和尾巴，叛逆又艺术。 → 请回答第8-10题（鲻鱼头/狼尾分支）</span>
+                    </div>
+                    <div class="option" data-value="D">
+                        <span class="option-label">D</span>
+                        <span class="option-text">卷毛/羊毛卷/慵懒卷——蓬松柔软，像一只毛茸茸的小动物。 → 请回答第11-13题（卷毛分支）</span>
+                    </div>
+                    <div class="option" data-value="E">
+                        <span class="option-label">E</span>
+                        <span class="option-text">怎么都好看，发型不是重点。 → 请回答第14-16题（无发型偏好分支）</span>
+                    </div>
+                </div>
+                <div class="navigation-buttons">
+                    <button id="prev-question" class="btn btn-secondary">上一题</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 结果页面 -->
+    <div id="result" class="page">
+        <div class="container">
+            <div class="glass">
+                <h1>测试结果</h1>
+                <div id="result-content" class="result-content">
+                    <div class="result-section">
+                        <h2>核心理想型定位</h2>
+                        <p id="tph-result" class="result-text">温柔治愈型</p>
+                    </div>
+                    <div class="result-section">
+                        <h2>专属复合人设标签</h2>
+                        <div id="labels" class="labels"></div>
+                    </div>
+                    <div class="result-section">
+                        <h2>深层心理解析</h2>
+                        <p id="psychology-analysis" class="result-text">你渴望被温柔对待，在关系中追求安全感和舒适感。</p>
+                    </div>
+                    <div class="result-section">
+                        <h2>理想恋人完整画像描述</h2>
+                        <p id="ideal-partner" class="result-text">她是一个温柔细腻、善解人意的人，能够理解你的情绪和需求。</p>
+                    </div>
+                    <div class="result-section">
+                        <h2>恋爱相处适配提醒</h2>
+                        <p id="compatibility-tips" class="result-text">在关系中，你需要学会珍惜对方的付出，同时也要给予对方足够的回应和支持。</p>
+                    </div>
+                    <div class="result-section">
+                        <h2>测试免责说明</h2>
+                        <p class="disclaimer">本测试结果反映的是您当前对理想关系的心理倾向。现实中的关系是流动的，标签仅作为探索自我的起点，而非束缚。愿你遇见那个让一切定义失效的人。</p>
+                    </div>
+                </div>
+                <button id="restart-test" class="btn">重新测试</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
